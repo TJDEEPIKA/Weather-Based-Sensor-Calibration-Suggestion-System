@@ -1,0 +1,43 @@
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+backend/.venv/
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.coverage
+coverage/
+htmlcov/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.vite/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Databases / runtime artifacts
+*.db
+*.sqlite3
+backend/vigil_pids.db
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
